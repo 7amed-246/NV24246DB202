@@ -1,0 +1,12 @@
+{
+  "name": "student-course-registration-system",
+  "version": "1.0.0",
+  "description": "MongoDB-based Student Course Registration Management System",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
